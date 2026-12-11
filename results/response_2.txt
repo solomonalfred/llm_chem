@@ -1,0 +1,33 @@
+{
+  "molecules": [
+    {"name": "Cinnamaldehyde", "smiles": "C1=CC=C(C=C1)C=O", "formula": "C9H8O"},
+    {"name": "Eugenol", "smiles": "COC1=CC=CC(=C1)C=C", "formula": "C10H12O2"},
+    {"name": "Capsaicin", "smiles": "CCCCC=CCC(C)CNC(=O)C1=CC=CC=C1O", "formula": "C18H27NO3"},
+    {"name": "Menthol", "smiles": "CC(C)C1CCC(C)CC1O", "formula": "C10H20O"},
+    {"name": "Thymol", "smiles": "CC1=CC(=CC=C1)C(C)C", "formula": "C10H14O"},
+    {"name": "Carvacrol", "smiles": "CC1=CC(=CC=C1)C(C)O", "formula": "C10H14O"},
+    {"name": "Anethole", "smiles": "COC1=CC=CC=C1C=CC", "formula": "C10H12O"},
+    {"name": "Limonene", "smiles": "CC1=CCC(CC1)C=C", "formula": "C10H16"},
+    {"name": "Camphor", "smiles": "CC1CCC2C(C1)C(=O)C2", "formula": "C10H16O"},
+    {"name": "Safrole", "smiles": "COC1=CC=CC2=C1OCC2", "formula": "C10H10O2"},
+    {"name": "Myrcene", "smiles": "CC(=CCC=C(C)C)C", "formula": "C10H16"},
+    {"name": "Linalool", "smiles": "CC(C)=CCC(C)(O)C=C", "formula": "C10H18O"},
+    {"name": "Geraniol", "smiles": "CC(=CCC=C(C)CO)C", "formula": "C10H18O"},
+    {"name": "Caryophyllene", "smiles": "CC1=CCC2CC1C3=CCC=CC3C2", "formula": "C15H24"},
+    {"name": "Piperine", "smiles": "CC1=CNC(=O)CC1=CC=CC2=CC=CC=C2OC", "formula": "C17H19NO3"},
+    {"name": "Vanillin", "smiles": "COC1=CC=C(C=C1)C=O", "formula": "C8H8O3"},
+    {"name": "Quercetin", "smiles": "C1=CC(=C(C=C1C2=C(C=C(C(=O)C3=C2C=CC(=C3)O)O)O)O)O", "formula": "C15H10O7"},
+    {"name": "Apigenin", "smiles": "C1=CC(=CC=C1C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O", "formula": "C15H10O5"},
+    {"name": "Curcumin", "smiles": "CC(=O)C=CC(=O)CC=CC(=O)C=CC(=O)C", "formula": "C21H20O6"},
+    {"name": "Eucalyptol", "smiles": "CC1CCC2C(C1)OCC2", "formula": "C10H18O"},
+    {"name": "Thujone", "smiles": "CC1=CCC2C1(C)C(=O)C2", "formula": "C10H16O"},
+    {"name": "Isoeugenol", "smiles": "COC1=CC=CC=C1C=CC", "formula": "C10H12O2"},
+    {"name": "Borneol", "smiles": "CC1CCC2C1(C)CC(O)C2", "formula": "C10H18O"},
+    {"name": "Carvone", "smiles": "CC1=CCC(=O)C=C1", "formula": "C10H14O"},
+    {"name": "Zingerone", "smiles": "CC1=CC(=O)CCC1", "formula": "C11H14O3"},
+    {"name": "Safranal", "smiles": "CC=CC=CC=O", "formula": "C10H14O"},
+    {"name": "Phellandrene", "smiles": "CC1=CCC(C)C1=C", "formula": "C10H16"},
+    {"name": "Geranyl acetate", "smiles": "CC(=CCC=C(C)COC(=O)C)C", "formula": "C12H20O2"},
+    {"name": "Methyl chavicol", "smiles": "COC1=CC=CC=C1C=C", "formula": "C10H12O"}
+  ]
+}

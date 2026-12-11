@@ -1,0 +1,1 @@
+{"molecules": [{"name": "Safranal", "smiles": "CC=CC=CC=O", "formula": "C10H14O"}]}

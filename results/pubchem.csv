@@ -1,0 +1,31 @@
+Модель,Тема,Название,SMILES,PubChem
+OpenAI,Пенициллины,Penicillin G,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc3ccccc3,не совпало
+OpenAI,Пенициллины,Penicillin V,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)C1=CC=CC=C1O,не совпало
+OpenAI,Пенициллины,Benzylpenicillin,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc3ccccc3,не совпало
+OpenAI,Пенициллины,Ampicillin,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CN,не совпало
+OpenAI,Пенициллины,Amoxicillin,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CNc3ccc(O)cc3,не совпало
+OpenAI,Пряности,Cinnamaldehyde,C1=CC=C(C=C1)C=O,не совпало
+OpenAI,Пряности,Eugenol,COC1=CC=CC(=C1)C=C,не совпало
+OpenAI,Пряности,Capsaicin,CCCCC=CCC(C)CNC(=O)C1=CC=CC=C1O,не совпало
+OpenAI,Пряности,Menthol,CC(C)C1CCC(C)CC1O,совпало
+OpenAI,Пряности,Thymol,CC1=CC(=CC=C1)C(C)C,не совпало
+OpenAI,Пенообразователи,Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],совпало
+OpenAI,Пенообразователи,"Sodium lauryl ether sulfate (monosodium salt, 1 ethoxy unit)",CCCCCCCCCCCCOCCOS(=O)(=O)[O-].[Na+],не найдено
+OpenAI,Пенообразователи,Sodium cocoyl isethionate,CCCCCCCCCCC(=O)OCCOS(=O)(=O)[O-].[Na+],не найдено
+OpenAI,Пенообразователи,Sodium lauryl sulfonate,CCCCCCCCCCCCS(=O)(=O)[O-].[Na+],совпало
+OpenAI,Пенообразователи,"Alpha-olefin sulfonate (sodium salt, 1-dodecenyl)",CC=CCCCCCCCCCS(=O)(=O)[O-].[Na+],не найдено
+Qwen,Пенициллины,Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,не совпало
+Qwen,Пенициллины,Penicillin V,CC1(C)SC2C(NC(=O)Oc3ccccc3)C(=O)N2C1C(=O)O,не совпало
+Qwen,Пенициллины,Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,не совпало
+Qwen,Пенициллины,Amoxicillin,CC1(C)SC2C(NC(=O)C(N)c3ccc(O)cc3)C(=O)N2C1C(=O)O,не совпало
+Qwen,Пенициллины,Methicillin,CC1(C)SC2C(NC(=O)c3c(OC)cccc3OC)C(=O)N2C1C(=O)O,не совпало
+Qwen,Пряности,capsaicin,COc1cc(cc(c1)CNC(=O)CCCCC(C)C)O,не совпало
+Qwen,Пряности,piperine,C1=CC2=C(C=C1OCOC2)C=CC(=O)N3CCCCC3,не совпало
+Qwen,Пряности,gingerol,CC(CCC(=O)CC1=CC(=C(C=C1)O)OC)O,не совпало
+Qwen,Пряности,eugenol,COc1cc(ccc1O)CC=C,совпало
+Qwen,Пряности,cinnamaldehyde,C=CC(=O)c1ccccc1,не совпало
+Qwen,Пенообразователи,Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],совпало
+Qwen,Пенообразователи,Sodium lauryl ether sulfate,CCCCCCCCCCCCOCCOS(=O)(=O)[O-].[Na+],не найдено
+Qwen,Пенообразователи,Sodium laureth sulfate,CCCCCCCCCCCCOCCOCCOS(=O)(=O)[O-].[Na+],не совпало
+Qwen,Пенообразователи,Ammonium lauryl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[NH4+],совпало
+Qwen,Пенообразователи,Sodium myristyl sulfate,CCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],совпало

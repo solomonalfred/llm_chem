@@ -1,0 +1,154 @@
+{
+  "molecules": [
+    {
+      "name": "Sodium dodecyl sulfate",
+      "smiles": "CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+      "formula": "C12H25NaO4S"
+    },
+    {
+      "name": "Sodium lauryl ether sulfate",
+      "smiles": "CCCCCCCCCCCCOCCOS(=O)(=O)[O-].[Na+]",
+      "formula": "C14H29NaO5S"
+    },
+    {
+      "name": "Sodium laureth sulfate",
+      "smiles": "CCCCCCCCCCCCOCCOCCOS(=O)(=O)[O-].[Na+]",
+      "formula": "C16H33NaO6S"
+    },
+    {
+      "name": "Ammonium lauryl sulfate",
+      "smiles": "CCCCCCCCCCCCOS(=O)(=O)[O-].[NH4+]",
+      "formula": "C12H29NO4S"
+    },
+    {
+      "name": "Sodium myristyl sulfate",
+      "smiles": "CCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+      "formula": "C14H29NaO4S"
+    },
+    {
+      "name": "Sodium cetyl sulfate",
+      "smiles": "CCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+      "formula": "C16H33NaO4S"
+    },
+    {
+      "name": "Sodium octyl sulfate",
+      "smiles": "CCCCCCCCOS(=O)(=O)[O-].[Na+]",
+      "formula": "C8H17NaO4S"
+    },
+    {
+      "name": "Sodium decyl sulfate",
+      "smiles": "CCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+      "formula": "C10H21NaO4S"
+    },
+    {
+      "name": "Sodium tetradecyl sulfate",
+      "smiles": "CCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+      "formula": "C14H29NaO4S"
+    },
+    {
+      "name": "Sodium hexadecyl sulfate",
+      "smiles": "CCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+      "formula": "C16H33NaO4S"
+    },
+    {
+      "name": "Sodium octadecyl sulfate",
+      "smiles": "CCCCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+      "formula": "C18H37NaO4S"
+    },
+    {
+      "name": "Potassium dodecyl sulfate",
+      "smiles": "CCCCCCCCCCCCOS(=O)(=O)[O-].[K+]",
+      "formula": "C12H25KO4S"
+    },
+    {
+      "name": "Triethanolamine lauryl sulfate",
+      "smiles": "CCCCCCCCCCCCOS(=O)(=O)[O-].N(CCO)(CCO)CCO",
+      "formula": "C18H41NO7S"
+    },
+    {
+      "name": "Sodium dodecylbenzenesulfonate",
+      "smiles": "CCCCCCCCCCCCc1ccc(cc1)S(=O)(=O)[O-].[Na+]",
+      "formula": "C18H29NaO3S"
+    },
+    {
+      "name": "Sodium linear alkylbenzene sulfonate",
+      "smiles": "CCCCCCCCCCc1ccc(cc1)S(=O)(=O)[O-].[Na+]",
+      "formula": "C16H25NaO3S"
+    },
+    {
+      "name": "Sodium olefin sulfonate",
+      "smiles": "CCCCCCCC=CCCCCS(=O)(=O)[O-].[Na+]",
+      "formula": "C14H27NaO3S"
+    },
+    {
+      "name": "Sodium alpha-olefin sulfonate",
+      "smiles": "CCCCCCC=CCCS(=O)(=O)[O-].[Na+]",
+      "formula": "C12H23NaO3S"
+    },
+    {
+      "name": "Disodium N-octadecylsulfosuccinate",
+      "smiles": "CCCCCCCCCCCCCCCCCCOC(=O)CH(S(=O)(=O)[O-])C(=O)O[Na+].[Na+]",
+      "formula": "C22H39Na2O7S"
+    },
+    {
+      "name": "Disodium N-dodecylsulfosuccinate",
+      "smiles": "CCCCCCCCCCCCOC(=O)CH(S(=O)(=O)[O-])C(=O)O[Na+].[Na+]",
+      "formula": "C16H27Na2O7S"
+    },
+    {
+      "name": "Sodium cocoamphoacetate",
+      "smiles": "CCCCCCCCCCCC(=O)NCC[N+](C)(C)CC(=O)[O-].[Na+]",
+      "formula": "C15H31N2NaO3"
+    },
+    {
+      "name": "Sodium lauroamphoacetate",
+      "smiles": "CCCCCCCCCCCC(=O)NCC[N+](C)(C)CC(=O)[O-].[Na+]",
+      "formula": "C15H31N2NaO3"
+    },
+    {
+      "name": "Cocamidopropyl betaine",
+      "smiles": "CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-]",
+      "formula": "C19H38N2O3"
+    },
+    {
+      "name": "Lauramidopropyl betaine",
+      "smiles": "CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-]",
+      "formula": "C19H38N2O3"
+    },
+    {
+      "name": "Sodium stearoyl lactylate",
+      "smiles": "CCCCCCCCCCCCCCCCCC(=O)OC(C)C(=O)O[Na+]",
+      "formula": "C21H39NaO4"
+    },
+    {
+      "name": "Sodium palmitoyl lactylate",
+      "smiles": "CCCCCCCCCCCCCCCC(=O)OC(C)C(=O)O[Na+]",
+      "formula": "C19H35NaO4"
+    },
+    {
+      "name": "Sodium myristoyl lactylate",
+      "smiles": "CCCCCCCCCCCCCC(=O)OC(C)C(=O)O[Na+]",
+      "formula": "C17H31NaO4"
+    },
+    {
+      "name": "Sodium caprylate",
+      "smiles": "CCCCCCCC(=O)[O-].[Na+]",
+      "formula": "C8H15NaO2"
+    },
+    {
+      "name": "Sodium caprate",
+      "smiles": "CCCCCCCCCC(=O)[O-].[Na+]",
+      "formula": "C10H19NaO2"
+    },
+    {
+      "name": "Sodium laurate",
+      "smiles": "CCCCCCCCCCCC(=O)[O-].[Na+]",
+      "formula": "C12H23NaO2"
+    },
+    {
+      "name": "Sodium myristate",
+      "smiles": "CCCCCCCCCCCCCC(=O)[O-].[Na+]",
+      "formula": "C14H27NaO2"
+    }
+  ]
+}

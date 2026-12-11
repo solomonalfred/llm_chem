@@ -1,0 +1,154 @@
+{
+  "molecules": [
+    {
+      "name": "Penicillin G",
+      "smiles": "CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O",
+      "formula": "C16H18N2O4S"
+    },
+    {
+      "name": "Penicillin V",
+      "smiles": "CC1(C)SC2C(NC(=O)Oc3ccccc3)C(=O)N2C1C(=O)O",
+      "formula": "C16H18N2O5S"
+    },
+    {
+      "name": "Ampicillin",
+      "smiles": "CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O",
+      "formula": "C16H19N3O4S"
+    },
+    {
+      "name": "Amoxicillin",
+      "smiles": "CC1(C)SC2C(NC(=O)C(N)c3ccc(O)cc3)C(=O)N2C1C(=O)O",
+      "formula": "C16H19N3O5S"
+    },
+    {
+      "name": "Methicillin",
+      "smiles": "CC1(C)SC2C(NC(=O)c3c(OC)cccc3OC)C(=O)N2C1C(=O)O",
+      "formula": "C17H18N2O6S"
+    },
+    {
+      "name": "Oxacillin",
+      "smiles": "CC1(C)SC2C(NC(=O)c3c(C)oc4ccccc34)C(=O)N2C1C(=O)O",
+      "formula": "C19H19N3O5S"
+    },
+    {
+      "name": "Cloxacillin",
+      "smiles": "CC1(C)SC2C(NC(=O)c3c(Cl)oc4ccccc34)C(=O)N2C1C(=O)O",
+      "formula": "C19H18ClN3O5S"
+    },
+    {
+      "name": "Dicloxacillin",
+      "smiles": "CC1(C)SC2C(NC(=O)c3c(Cl)oc4cc(Cl)ccc34)C(=O)N2C1C(=O)O",
+      "formula": "C19H17Cl2N3O5S"
+    },
+    {
+      "name": "Flucloxacillin",
+      "smiles": "CC1(C)SC2C(NC(=O)c3c(F)oc4ccccc34)C(=O)N2C1C(=O)O",
+      "formula": "C19H18FN3O5S"
+    },
+    {
+      "name": "Nafcillin",
+      "smiles": "CC1(C)SC2C(NC(=O)c3c(CC)oc4ccccc34)C(=O)N2C1C(=O)O",
+      "formula": "C21H22N2O5S"
+    },
+    {
+      "name": "Phenethicillin",
+      "smiles": "CC1(C)SC2C(NC(=O)COc3ccccc3)C(=O)N2C1C(=O)O",
+      "formula": "C17H20N2O5S"
+    },
+    {
+      "name": "Propicillin",
+      "smiles": "CC1(C)SC2C(NC(=O)C(O)CC)C(=O)N2C1C(=O)O",
+      "formula": "C14H20N2O5S"
+    },
+    {
+      "name": "Carbenicillin",
+      "smiles": "CC1(C)SC2C(NC(=O)C(O)c3ccccc3)C(=O)N2C1C(=O)O",
+      "formula": "C17H18N2O6S"
+    },
+    {
+      "name": "Ticarcillin",
+      "smiles": "CC1(C)SC2C(NC(=O)C(S)c3cccs3)C(=O)N2C1C(=O)O",
+      "formula": "C15H16N2O6S2"
+    },
+    {
+      "name": "Azlocillin",
+      "smiles": "CC1(C)SC2C(NC(=O)C(N=C=S)Nc3ccccc3)C(=O)N2C1C(=O)O",
+      "formula": "C20H23N5O5S"
+    },
+    {
+      "name": "Mezlocillin",
+      "smiles": "CC1(C)SC2C(NC(=O)C(N)Nc3cccs3)C(=O)N2C1C(=O)O",
+      "formula": "C21H25N5O6S2"
+    },
+    {
+      "name": "Pivampicillin",
+      "smiles": "CC(C)OC(=O)OC(C)(C)C(=O)NC1C2SC(C)(C)C(N2C1=O)C(=O)NC(C)c3ccccc3",
+      "formula": "C22H29N3O6S"
+    },
+    {
+      "name": "Bacampicillin",
+      "smiles": "CCOC(=O)OC(C)(C)C(=O)NC1C2SC(C)(C)C(N2C1=O)C(=O)NC(C)c3ccccc3",
+      "formula": "C21H27N3O6S"
+    },
+    {
+      "name": "Hetacillin",
+      "smiles": "CC1(C)SC2C(NC(=O)C3CN(C)CC3)C(=O)N2C1C(=O)O",
+      "formula": "C19H25N3O4S"
+    },
+    {
+      "name": "Epicillin",
+      "smiles": "CC1(C)SC2C(NC(=O)C(N)c3ccc(O)cc3)C(=O)N2C1C(=O)O",
+      "formula": "C16H19N3O5S"
+    },
+    {
+      "name": "Talampicillin",
+      "smiles": "CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)OC(C)(C)C(=O)O",
+      "formula": "C20H23N3O7S"
+    },
+    {
+      "name": "Metampicillin",
+      "smiles": "CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O[Na]",
+      "formula": "C16H18N3NaO4S"
+    },
+    {
+      "name": "Sulbenicillin",
+      "smiles": "CC1(C)SC2C(NC(=O)C(S)c3ccccc3)C(=O)N2C1C(=O)O",
+      "formula": "C17H18N2O6S2"
+    },
+    {
+      "name": "Temocillin",
+      "smiles": "CC1(C)SC2C(NC(=O)C(OC)c3cccs3)C(=O)N2C1C(=O)O",
+      "formula": "C16H16N2O7S2"
+    },
+    {
+      "name": "Aspoxicillin",
+      "smiles": "CC1(C)SC2C(NC(=O)C(N)C(=O)O)C(=O)N2C1C(=O)O",
+      "formula": "C15H17N3O7S"
+    },
+    {
+      "name": "Cyclacillin",
+      "smiles": "CC1(C)SC2C(NC(=O)C3CCCCC3)C(=O)N2C1C(=O)O",
+      "formula": "C17H23N3O4S"
+    },
+    {
+      "name": "Epicillin",
+      "smiles": "CC1(C)SC2C(NC(=O)C(N)c3ccc(O)cc3)C(=O)N2C1C(=O)O",
+      "formula": "C16H19N3O5S"
+    },
+    {
+      "name": "Isethamicillin",
+      "smiles": "CC1(C)SC2C(NC(=O)C(N)CS(=O)(=O)O)C(=O)N2C1C(=O)O",
+      "formula": "C14H19N3O8S2"
+    },
+    {
+      "name": "Lenampicillin",
+      "smiles": "CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)OC(C)OC(=O)C(C)C",
+      "formula": "C23H31N3O7S"
+    },
+    {
+      "name": "Penamecillin",
+      "smiles": "CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)OC(C)(C)C(=O)O",
+      "formula": "C20H23N3O7S"
+    }
+  ]
+}

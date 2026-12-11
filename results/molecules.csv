@@ -1,0 +1,181 @@
+Модель,Тема,Название,SMILES,Канонический SMILES,Корректный SMILES,Формула модели,Формула RDKit,Формула совпала
+OpenAI,Пенициллины,Penicillin G,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc3ccccc3,CC1(C)S[C@H]2CC(=O)N[C@@H]2C(=O)N1C(=O)CCc1ccccc1,True,C16H18N2O4S,C17H20N2O3S,False
+OpenAI,Пенициллины,Penicillin V,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)C1=CC=CC=C1O,CC1(C)S[C@H]2CC(=O)N[C@@H]2C(=O)N1C(=O)c1ccccc1O,True,C16H18N2O5S,C15H16N2O4S,False
+OpenAI,Пенициллины,Benzylpenicillin,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc3ccccc3,CC1(C)S[C@H]2CC(=O)N[C@@H]2C(=O)N1C(=O)CCc1ccccc1,True,C16H18N2O4S,C17H20N2O3S,False
+OpenAI,Пенициллины,Ampicillin,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CN,CC1(C)S[C@H]2CC(=O)N[C@@H]2C(=O)N1C(=O)CN,True,C16H19N3O4S,C10H15N3O3S,False
+OpenAI,Пенициллины,Amoxicillin,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CNc3ccc(O)cc3,CC1(C)S[C@H]2CC(=O)N[C@@H]2C(=O)N1C(=O)CNc1ccc(O)cc1,True,C16H19N3O5S,C16H19N3O4S,False
+OpenAI,Пенициллины,Cloxacillin,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)C1=C(C)C=CC(Cl)=C1,Cc1ccc(Cl)cc1C(=O)N1C(=O)[C@H]2NC(=O)C[C@@H]2SC1(C)C,True,C19H18ClN3O5S,C16H17ClN2O3S,False
+OpenAI,Пенициллины,Dicloxacillin,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)C1=C(C)C=C(Cl)C(Cl)=C1,Cc1cc(Cl)c(Cl)cc1C(=O)N1C(=O)[C@H]2NC(=O)C[C@@H]2SC1(C)C,True,C19H17Cl2N3O5S,C16H16Cl2N2O3S,False
+OpenAI,Пенициллины,Flucloxacillin,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)C1=C(C)C=C(F)C=C1,Cc1cc(F)ccc1C(=O)N1C(=O)[C@H]2NC(=O)C[C@@H]2SC1(C)C,True,C19H18FN3O5S,C16H17FN2O3S,False
+OpenAI,Пенициллины,Methicillin,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)C1=CC=C(C)C(C)=C1,Cc1ccc(C(=O)N2C(=O)[C@H]3NC(=O)C[C@@H]3SC2(C)C)cc1C,True,C17H19N3O5S,C17H20N2O3S,False
+OpenAI,Пенициллины,Nafcillin,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CC1=CC=CC=C1C(C)C,CC(C)c1ccccc1CC(=O)N1C(=O)[C@H]2NC(=O)C[C@@H]2SC1(C)C,True,C21H22N2O5S,C19H24N2O3S,False
+OpenAI,Пенициллины,Oxacillin,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)C1=CC=CC(Cl)=C1,CC1(C)S[C@H]2CC(=O)N[C@@H]2C(=O)N1C(=O)c1cccc(Cl)c1,True,C19H18ClN3O5S,C15H15ClN2O3S,False
+OpenAI,Пенициллины,Penicillin O,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CC=CC,CC=CCC(=O)N1C(=O)[C@H]2NC(=O)C[C@@H]2SC1(C)C,True,C14H16N2O4S,C13H18N2O3S,False
+OpenAI,Пенициллины,Penicillin N,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CC(C)C,CC(C)CC(=O)N1C(=O)[C@H]2NC(=O)C[C@@H]2SC1(C)C,True,C15H20N2O4S,C13H20N2O3S,False
+OpenAI,Пенициллины,Penicillin F,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCC,CCCC(=O)N1C(=O)[C@H]2NC(=O)C[C@@H]2SC1(C)C,True,C14H18N2O4S,C12H18N2O3S,False
+OpenAI,Пенициллины,Penicillin K,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CC(C)O,CC(O)CC(=O)N1C(=O)[C@H]2NC(=O)C[C@@H]2SC1(C)C,True,C15H20N2O5S,C12H18N2O4S,False
+OpenAI,Пенициллины,Penicillin V Potassium,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)C1=CC=CC=C1O.[K+],CC1(C)S[C@H]2CC(=O)N[C@@H]2C(=O)N1C(=O)c1ccccc1O.[K+],True,C16H17KN2O5S,C15H16KN2O4S+,False
+OpenAI,Пенициллины,6-Aminopenicillanic acid,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1,CC1(C)NC(=O)[C@H]2NC(=O)C[C@@H]2S1,True,C8H12N2O3S,C8H12N2O2S,False
+OpenAI,Пенициллины,Pheneticillin,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCOC,COCCC(=O)N1C(=O)[C@H]2NC(=O)C[C@@H]2SC1(C)C,True,C14H18N2O5S,C12H18N2O4S,False
+OpenAI,Пенициллины,Hetacillin,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCOCO,CC1(C)S[C@H]2CC(=O)N[C@@H]2C(=O)N1C(=O)CCOCO,True,C14H20N2O6S,C12H18N2O5S,False
+OpenAI,Пенициллины,Carbenicillin,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CC(=O)O,CC1(C)S[C@H]2CC(=O)N[C@@H]2C(=O)N1C(=O)CC(=O)O,True,C17H18N2O6S,C11H14N2O5S,False
+OpenAI,Пенициллины,Carbenicillin indanyl,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CC(=O)OC1=CC=CC2=CC=CC=C12,CC1(C)S[C@H]2CC(=O)N[C@@H]2C(=O)N1C(=O)CC(=O)Oc1cccc2ccccc12,True,C25H22N2O6S,C21H20N2O5S,False
+OpenAI,Пенициллины,Ticarcillin,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CC(=O)C1=CC=CC=C1S,CC1(C)S[C@H]2CC(=O)N[C@@H]2C(=O)N1C(=O)CC(=O)c1ccccc1S,True,C16H16N2O6S2,C17H18N2O4S2,False
+OpenAI,Пенициллины,Clavulanic acid,O=C1OC2C(C(O)C1)N2C(=O)O,O=C1CC(O)C2C(O1)N2C(=O)O,True,C8H9NO5,C6H7NO5,False
+OpenAI,Пенициллины,Azlocillin,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)NC1=CN=CN1C,Cn1cncc1NC(=O)N1C(=O)[C@H]2NC(=O)C[C@@H]2SC1(C)C,True,C20H22N6O5S,C13H17N5O3S,False
+OpenAI,Пенициллины,Mecillinam,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CN,CC1(C)S[C@H]2CC(=O)N[C@@H]2C(=O)N1C(=O)CN,True,C14H19N3O4S,C10H15N3O3S,False
+OpenAI,Пенициллины,Naficillin,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CC1=CC=CC=C1C(C)C,CC(C)c1ccccc1CC(=O)N1C(=O)[C@H]2NC(=O)C[C@@H]2SC1(C)C,True,C21H22N2O5S,C19H24N2O3S,False
+OpenAI,Пенициллины,Metampicillin,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CNCCN,CC1(C)S[C@H]2CC(=O)N[C@@H]2C(=O)N1C(=O)CNCCN,True,C18H24N4O4S,C12H20N4O3S,False
+OpenAI,Пенициллины,Phenoxymethylpenicillin,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)COc1ccccc1,CC1(C)S[C@H]2CC(=O)N[C@@H]2C(=O)N1C(=O)COc1ccccc1,True,C16H18N2O5S,C16H18N2O4S,False
+OpenAI,Пенициллины,Pivampicillin,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CNCC(C)C(=O)OC(C)C,CC(C)OC(=O)C(C)CNCC(=O)N1C(=O)[C@H]2NC(=O)C[C@@H]2SC1(C)C,True,C20H28N2O6S,C17H27N3O5S,False
+OpenAI,Пенициллины,Propicillin,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CC,CCC(=O)N1C(=O)[C@H]2NC(=O)C[C@@H]2SC1(C)C,True,C13H16N2O4S,C11H16N2O3S,False
+OpenAI,Пряности,Cinnamaldehyde,C1=CC=C(C=C1)C=O,O=Cc1ccccc1,True,C9H8O,C7H6O,False
+OpenAI,Пряности,Eugenol,COC1=CC=CC(=C1)C=C,C=Cc1cccc(OC)c1,True,C10H12O2,C9H10O,False
+OpenAI,Пряности,Capsaicin,CCCCC=CCC(C)CNC(=O)C1=CC=CC=C1O,CCCCC=CCC(C)CNC(=O)c1ccccc1O,True,C18H27NO3,C17H25NO2,False
+OpenAI,Пряности,Menthol,CC(C)C1CCC(C)CC1O,CC1CCC(C(C)C)C(O)C1,True,C10H20O,C10H20O,True
+OpenAI,Пряности,Thymol,CC1=CC(=CC=C1)C(C)C,Cc1cccc(C(C)C)c1,True,C10H14O,C10H14,False
+OpenAI,Пряности,Carvacrol,CC1=CC(=CC=C1)C(C)O,Cc1cccc(C(C)O)c1,True,C10H14O,C9H12O,False
+OpenAI,Пряности,Anethole,COC1=CC=CC=C1C=CC,CC=Cc1ccccc1OC,True,C10H12O,C10H12O,True
+OpenAI,Пряности,Limonene,CC1=CCC(CC1)C=C,C=CC1CC=C(C)CC1,True,C10H16,C9H14,False
+OpenAI,Пряности,Camphor,CC1CCC2C(C1)C(=O)C2,CC1CCC2CC(=O)C2C1,True,C10H16O,C9H14O,False
+OpenAI,Пряности,Safrole,COC1=CC=CC2=C1OCC2,COc1cccc2c1OCC2,True,C10H10O2,C9H10O2,False
+OpenAI,Пряности,Myrcene,CC(=CCC=C(C)C)C,CC(C)=CCC=C(C)C,True,C10H16,C9H16,False
+OpenAI,Пряности,Linalool,CC(C)=CCC(C)(O)C=C,C=CC(C)(O)CC=C(C)C,True,C10H18O,C9H16O,False
+OpenAI,Пряности,Geraniol,CC(=CCC=C(C)CO)C,CC(C)=CCC=C(C)CO,True,C10H18O,C9H16O,False
+OpenAI,Пряности,Caryophyllene,CC1=CCC2CC1C3=CCC=CC3C2,CC1=CCC2CC3C=CCC=C3C1C2,True,C15H24,C14H18,False
+OpenAI,Пряности,Piperine,CC1=CNC(=O)CC1=CC=CC2=CC=CC=C2OC,COc1ccccc1C=CC=C1CC(=O)NC=C1C,True,C17H19NO3,C16H17NO2,False
+OpenAI,Пряности,Vanillin,COC1=CC=C(C=C1)C=O,COc1ccc(C=O)cc1,True,C8H8O3,C8H8O2,False
+OpenAI,Пряности,Quercetin,C1=CC(=C(C=C1C2=C(C=C(C(=O)C3=C2C=CC(=C3)O)O)O)O)O,O=c1c(O)cc(O)c(-c2ccc(O)c(O)c2)c2ccc(O)cc12,True,C15H10O7,C17H12O6,False
+OpenAI,Пряности,Apigenin,C1=CC(=CC=C1C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O,O=c1cc(-c2ccc(O)cc2)oc2cc(O)cc(O)c12,True,C15H10O5,C15H10O5,True
+OpenAI,Пряности,Curcumin,CC(=O)C=CC(=O)CC=CC(=O)C=CC(=O)C,CC(=O)C=CC(=O)C=CCC(=O)C=CC(C)=O,True,C21H20O6,C13H14O4,False
+OpenAI,Пряности,Eucalyptol,CC1CCC2C(C1)OCC2,CC1CCC2CCOC2C1,True,C10H18O,C9H16O,False
+OpenAI,Пряности,Thujone,CC1=CCC2C1(C)C(=O)C2,CC1=CCC2CC(=O)C12C,True,C10H16O,C9H12O,False
+OpenAI,Пряности,Isoeugenol,COC1=CC=CC=C1C=CC,CC=Cc1ccccc1OC,True,C10H12O2,C10H12O,False
+OpenAI,Пряности,Borneol,CC1CCC2C1(C)CC(O)C2,CC1CCC2CC(O)CC12C,True,C10H18O,C10H18O,True
+OpenAI,Пряности,Carvone,CC1=CCC(=O)C=C1,CC1=CCC(=O)C=C1,True,C10H14O,C7H8O,False
+OpenAI,Пряности,Zingerone,CC1=CC(=O)CCC1,CC1=CC(=O)CCC1,True,C11H14O3,C7H10O,False
+OpenAI,Пряности,Safranal,CC=CC=CC=O,CC=CC=CC=O,True,C10H14O,C6H8O,False
+OpenAI,Пряности,Phellandrene,CC1=CCC(C)C1=C,C=C1C(C)=CCC1C,True,C10H16,C8H12,False
+OpenAI,Пряности,Geranyl acetate,CC(=CCC=C(C)COC(=O)C)C,CC(=O)OCC(C)=CCC=C(C)C,True,C12H20O2,C11H18O2,False
+OpenAI,Пряности,Methyl chavicol,COC1=CC=CC=C1C=C,C=Cc1ccccc1OC,True,C10H12O,C9H10O,False
+OpenAI,Пряности,Safranal,CC=CC=CC=O,CC=CC=CC=O,True,C10H14O,C6H8O,False
+OpenAI,Пенообразователи,Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],True,C12H25NaO4S,C12H25NaO4S,True
+OpenAI,Пенообразователи,"Sodium lauryl ether sulfate (monosodium salt, 1 ethoxy unit)",CCCCCCCCCCCCOCCOS(=O)(=O)[O-].[Na+],CCCCCCCCCCCCOCCOS(=O)(=O)[O-].[Na+],True,C14H29NaO5S,C14H29NaO5S,True
+OpenAI,Пенообразователи,Sodium cocoyl isethionate,CCCCCCCCCCC(=O)OCCOS(=O)(=O)[O-].[Na+],CCCCCCCCCCC(=O)OCCOS(=O)(=O)[O-].[Na+],True,C15H29NaO5S,C13H25NaO6S,False
+OpenAI,Пенообразователи,Sodium lauryl sulfonate,CCCCCCCCCCCCS(=O)(=O)[O-].[Na+],CCCCCCCCCCCCS(=O)(=O)[O-].[Na+],True,C12H25NaO3S,C12H25NaO3S,True
+OpenAI,Пенообразователи,"Alpha-olefin sulfonate (sodium salt, 1-dodecenyl)",CC=CCCCCCCCCCS(=O)(=O)[O-].[Na+],CC=CCCCCCCCCCS(=O)(=O)[O-].[Na+],True,C12H23NaO3S,C12H23NaO3S,True
+OpenAI,Пенообразователи,Sodium laurate,CCCCCCCCCCCC(=O)[O-].[Na+],CCCCCCCCCCCC(=O)[O-].[Na+],True,C12H23NaO2,C12H23NaO2,True
+OpenAI,Пенообразователи,Sodium stearate,CCCCCCCCCCCCCCCC(=O)[O-].[Na+],CCCCCCCCCCCCCCCC(=O)[O-].[Na+],True,C18H35NaO2,C16H31NaO2,False
+OpenAI,Пенообразователи,Sodium oleate,CCCCCCCC=CCCCCCCCC(=O)[O-].[Na+],CCCCCCCC=CCCCCCCCC(=O)[O-].[Na+],True,C18H33NaO2,C17H31NaO2,False
+OpenAI,Пенообразователи,Sodium methyl lauryl ether sulfate,CCCCCCCCCCCCOCOCOS(=O)(=O)[O-].[Na+],CCCCCCCCCCCCOCOCOS(=O)(=O)[O-].[Na+],True,C13H27NaO6S,C14H29NaO6S,False
+OpenAI,Пенообразователи,Sodium lauryl sarcosinate,CCCCCCCCCCCCC(=O)NCC([O-])=O.[Na+],CCCCCCCCCCCCC(=O)NCC(=O)[O-].[Na+],True,C13H24NNaO3,C15H28NNaO3,False
+OpenAI,Пенообразователи,Sodium cocamidopropyl betaine,CCCCCCCCCCCCN(CC(=O)N(C)C)CC([O-])=O.[Na+],CCCCCCCCCCCCN(CC(=O)[O-])CC(=O)N(C)C.[Na+],True,C19H37N2NaO3,C18H35N2NaO3,False
+OpenAI,Пенообразователи,Sodium lauryl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],True,C12H25NaO4S,C12H25NaO4S,True
+OpenAI,Пенообразователи,Sodium laureth sulfate (2 ethoxy units),CCCCCCCCCCCCOCCOCCOS(=O)(=O)[O-].[Na+],CCCCCCCCCCCCOCCOCCOS(=O)(=O)[O-].[Na+],True,C16H33NaO7S,C16H33NaO6S,False
+OpenAI,Пенообразователи,Sodium lauryl glucoside sulfate,CCCCCCCCCCCCOC1C(C(C(C(O1)OS(=O)(=O)[O-])O)O)O.[Na+],CCCCCCCCCCCCOC1OC(OS(=O)(=O)[O-])C(O)C(O)C1O.[Na+],True,C18H35NaO10S,C17H33NaO9S,False
+OpenAI,Пенообразователи,Sodium myreth sulfate (2 ethoxy units),CCCCCCCCCCCOCCOCCOS(=O)(=O)[O-].[Na+],CCCCCCCCCCCOCCOCCOS(=O)(=O)[O-].[Na+],True,C16H33NaO7S,C15H31NaO6S,False
+OpenAI,Пенообразователи,Sodium lauryl sulfoacetate,CCCCCCCCCCCCOS(=O)(=O)CC([O-])=O.[Na+],CCCCCCCCCCCCOS(=O)(=O)CC(=O)[O-].[Na+],True,C14H27NaO6S,C14H27NaO5S,False
+OpenAI,Пенообразователи,Sodium lauroyl sarcosinate,CCCCCCCCCCC(=O)NCC([O-])=O.[Na+],CCCCCCCCCCC(=O)NCC(=O)[O-].[Na+],True,C13H24NNaO3,C13H24NNaO3,True
+OpenAI,Пенообразователи,Sodium xylene sulfonate,CC1=CC=C(C=C1)S(=O)(=O)[O-].[Na+],Cc1ccc(S(=O)(=O)[O-])cc1.[Na+],True,C8H7NaO3S,C7H7NaO3S,False
+OpenAI,Пенообразователи,Sodium salt of alpha-sulfo fatty acid (C12),CCCCCCCCCCCCS(=O)(=O)[O-].[Na+],CCCCCCCCCCCCS(=O)(=O)[O-].[Na+],True,C12H25NaO3S,C12H25NaO3S,True
+OpenAI,Пенообразователи,Sodium lauryl phosphate,CCCCCCCCCCCCOP(=O)([O-])[O-].[Na+].[Na+],CCCCCCCCCCCCOP(=O)([O-])[O-].[Na+].[Na+],True,C12H24Na2O4P,C12H25Na2O4P,False
+OpenAI,Пенообразователи,Sodium N-lauroyl glutamate,CCCCCCCCCCC(=O)N[C@H](CCC(=O)[O-])C([O-])=O.[Na+],CCCCCCCCCCC(=O)N[C@H](CCC(=O)[O-])C(=O)[O-].[Na+],True,C15H26NNa2O5,C16H27NNaO5-,False
+OpenAI,Пенообразователи,"Sodium lauryl amino acid surfactant (N-acyl amino acid, sodium salt)",CCCCCCCCCCC(=O)NCC([O-])=O.[Na+],CCCCCCCCCCC(=O)NCC(=O)[O-].[Na+],True,C13H24NNaO3,C13H24NNaO3,True
+OpenAI,Пенообразователи,Sodium dodecylbenzene sulfonate,CCCCCCCCCCCCC1=CC=C(C=C1)S(=O)(=O)[O-].[Na+],CCCCCCCCCCCCc1ccc(S(=O)(=O)[O-])cc1.[Na+],True,C18H29NaO3S,C18H29NaO3S,True
+OpenAI,Пенообразователи,Sodium lauryl sulfonate,CCCCCCCCCCCCS(=O)(=O)[O-].[Na+],CCCCCCCCCCCCS(=O)(=O)[O-].[Na+],True,C12H25NaO3S,C12H25NaO3S,True
+OpenAI,Пенообразователи,Sodium lauryl methyl sulfonate,CCCCCCCCCCCOS(=O)(=O)[O-].[Na+],CCCCCCCCCCCOS(=O)(=O)[O-].[Na+],True,C12H25NaO4S,C11H23NaO4S,False
+OpenAI,Пенообразователи,Sodium cocoyl glutamate,CCCCCCCCCCC(=O)N[C@H](CCC(=O)[O-])C([O-])=O.[Na+],CCCCCCCCCCC(=O)N[C@H](CCC(=O)[O-])C(=O)[O-].[Na+],True,C15H26NNa2O5,C16H27NNaO5-,False
+OpenAI,Пенообразователи,Sodium lauryl ether carboxylate,CCCCCCCCCCCCOCC([O-])=O.[Na+],CCCCCCCCCCCCOCC(=O)[O-].[Na+],True,C14H27NaO3,C14H27NaO3,True
+OpenAI,Пенообразователи,Sodium laureth carboxylate (2 ethoxy units),CCCCCCCCCCCCOCCOCC([O-])=O.[Na+],CCCCCCCCCCCCOCCOCC(=O)[O-].[Na+],True,C16H31NaO5,C16H31NaO4,False
+OpenAI,Пенообразователи,Sodium lauryl sarcosinate,CCCCCCCCCCC(=O)NCC([O-])=O.[Na+],CCCCCCCCCCC(=O)NCC(=O)[O-].[Na+],True,C13H24NNaO3,C13H24NNaO3,True
+OpenAI,Пенообразователи,Sodium stearoyl lactylate,CCCCCCCCCCCCCCCC(=O)OCC(C(=O)[O-])O.[Na+],CCCCCCCCCCCCCCCC(=O)OCC(O)C(=O)[O-].[Na+],True,C21H39NaO6,C19H35NaO5,False
+Qwen,Пенициллины,Penicillin G,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O,True,C16H18N2O4S,C16H18N2O4S,True
+Qwen,Пенициллины,Penicillin V,CC1(C)SC2C(NC(=O)Oc3ccccc3)C(=O)N2C1C(=O)O,CC1(C)SC2C(NC(=O)Oc3ccccc3)C(=O)N2C1C(=O)O,True,C16H18N2O5S,C15H16N2O5S,False
+Qwen,Пенициллины,Ampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O,True,C16H19N3O4S,C16H19N3O4S,True
+Qwen,Пенициллины,Amoxicillin,CC1(C)SC2C(NC(=O)C(N)c3ccc(O)cc3)C(=O)N2C1C(=O)O,CC1(C)SC2C(NC(=O)C(N)c3ccc(O)cc3)C(=O)N2C1C(=O)O,True,C16H19N3O5S,C16H19N3O5S,True
+Qwen,Пенициллины,Methicillin,CC1(C)SC2C(NC(=O)c3c(OC)cccc3OC)C(=O)N2C1C(=O)O,COc1cccc(OC)c1C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O,True,C17H18N2O6S,C17H20N2O6S,False
+Qwen,Пенициллины,Oxacillin,CC1(C)SC2C(NC(=O)c3c(C)oc4ccccc34)C(=O)N2C1C(=O)O,Cc1oc2ccccc2c1C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O,True,C19H19N3O5S,C18H18N2O5S,False
+Qwen,Пенициллины,Cloxacillin,CC1(C)SC2C(NC(=O)c3c(Cl)oc4ccccc34)C(=O)N2C1C(=O)O,CC1(C)SC2C(NC(=O)c3c(Cl)oc4ccccc34)C(=O)N2C1C(=O)O,True,C19H18ClN3O5S,C17H15ClN2O5S,False
+Qwen,Пенициллины,Dicloxacillin,CC1(C)SC2C(NC(=O)c3c(Cl)oc4cc(Cl)ccc34)C(=O)N2C1C(=O)O,CC1(C)SC2C(NC(=O)c3c(Cl)oc4cc(Cl)ccc34)C(=O)N2C1C(=O)O,True,C19H17Cl2N3O5S,C17H14Cl2N2O5S,False
+Qwen,Пенициллины,Flucloxacillin,CC1(C)SC2C(NC(=O)c3c(F)oc4ccccc34)C(=O)N2C1C(=O)O,CC1(C)SC2C(NC(=O)c3c(F)oc4ccccc34)C(=O)N2C1C(=O)O,True,C19H18FN3O5S,C17H15FN2O5S,False
+Qwen,Пенициллины,Nafcillin,CC1(C)SC2C(NC(=O)c3c(CC)oc4ccccc34)C(=O)N2C1C(=O)O,CCc1oc2ccccc2c1C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O,True,C21H22N2O5S,C19H20N2O5S,False
+Qwen,Пенициллины,Phenethicillin,CC1(C)SC2C(NC(=O)COc3ccccc3)C(=O)N2C1C(=O)O,CC1(C)SC2C(NC(=O)COc3ccccc3)C(=O)N2C1C(=O)O,True,C17H20N2O5S,C16H18N2O5S,False
+Qwen,Пенициллины,Propicillin,CC1(C)SC2C(NC(=O)C(O)CC)C(=O)N2C1C(=O)O,CCC(O)C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O,True,C14H20N2O5S,C12H18N2O5S,False
+Qwen,Пенициллины,Carbenicillin,CC1(C)SC2C(NC(=O)C(O)c3ccccc3)C(=O)N2C1C(=O)O,CC1(C)SC2C(NC(=O)C(O)c3ccccc3)C(=O)N2C1C(=O)O,True,C17H18N2O6S,C16H18N2O5S,False
+Qwen,Пенициллины,Ticarcillin,CC1(C)SC2C(NC(=O)C(S)c3cccs3)C(=O)N2C1C(=O)O,CC1(C)SC2C(NC(=O)C(S)c3cccs3)C(=O)N2C1C(=O)O,True,C15H16N2O6S2,C14H16N2O4S3,False
+Qwen,Пенициллины,Azlocillin,CC1(C)SC2C(NC(=O)C(N=C=S)Nc3ccccc3)C(=O)N2C1C(=O)O,CC1(C)SC2C(NC(=O)C(N=C=S)Nc3ccccc3)C(=O)N2C1C(=O)O,True,C20H23N5O5S,C17H18N4O4S2,False
+Qwen,Пенициллины,Mezlocillin,CC1(C)SC2C(NC(=O)C(N)Nc3cccs3)C(=O)N2C1C(=O)O,CC1(C)SC2C(NC(=O)C(N)Nc3cccs3)C(=O)N2C1C(=O)O,True,C21H25N5O6S2,C14H18N4O4S2,False
+Qwen,Пенициллины,Pivampicillin,CC(C)OC(=O)OC(C)(C)C(=O)NC1C2SC(C)(C)C(N2C1=O)C(=O)NC(C)c3ccccc3,CC(C)OC(=O)OC(C)(C)C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)NC(C)c1ccccc1,True,C22H29N3O6S,C24H33N3O6S,False
+Qwen,Пенициллины,Bacampicillin,CCOC(=O)OC(C)(C)C(=O)NC1C2SC(C)(C)C(N2C1=O)C(=O)NC(C)c3ccccc3,CCOC(=O)OC(C)(C)C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)NC(C)c1ccccc1,True,C21H27N3O6S,C23H31N3O6S,False
+Qwen,Пенициллины,Hetacillin,CC1(C)SC2C(NC(=O)C3CN(C)CC3)C(=O)N2C1C(=O)O,CN1CCC(C(=O)NC2C(=O)N3C2SC(C)(C)C3C(=O)O)C1,True,C19H25N3O4S,C14H21N3O4S,False
+Qwen,Пенициллины,Epicillin,CC1(C)SC2C(NC(=O)C(N)c3ccc(O)cc3)C(=O)N2C1C(=O)O,CC1(C)SC2C(NC(=O)C(N)c3ccc(O)cc3)C(=O)N2C1C(=O)O,True,C16H19N3O5S,C16H19N3O5S,True
+Qwen,Пенициллины,Talampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)OC(C)(C)C(=O)O,CC(C)(OC(=O)C1N2C(=O)C(NC(=O)C(N)c3ccccc3)C2SC1(C)C)C(=O)O,True,C20H23N3O7S,C20H25N3O6S,False
+Qwen,Пенициллины,Metampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O[Na],CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)[O][Na],True,C16H18N3NaO4S,C16H18N3NaO4S,True
+Qwen,Пенициллины,Sulbenicillin,CC1(C)SC2C(NC(=O)C(S)c3ccccc3)C(=O)N2C1C(=O)O,CC1(C)SC2C(NC(=O)C(S)c3ccccc3)C(=O)N2C1C(=O)O,True,C17H18N2O6S2,C16H18N2O4S2,False
+Qwen,Пенициллины,Temocillin,CC1(C)SC2C(NC(=O)C(OC)c3cccs3)C(=O)N2C1C(=O)O,COC(C(=O)NC1C(=O)N2C1SC(C)(C)C2C(=O)O)c1cccs1,True,C16H16N2O7S2,C15H18N2O5S2,False
+Qwen,Пенициллины,Aspoxicillin,CC1(C)SC2C(NC(=O)C(N)C(=O)O)C(=O)N2C1C(=O)O,CC1(C)SC2C(NC(=O)C(N)C(=O)O)C(=O)N2C1C(=O)O,True,C15H17N3O7S,C11H15N3O6S,False
+Qwen,Пенициллины,Cyclacillin,CC1(C)SC2C(NC(=O)C3CCCCC3)C(=O)N2C1C(=O)O,CC1(C)SC2C(NC(=O)C3CCCCC3)C(=O)N2C1C(=O)O,True,C17H23N3O4S,C15H22N2O4S,False
+Qwen,Пенициллины,Epicillin,CC1(C)SC2C(NC(=O)C(N)c3ccc(O)cc3)C(=O)N2C1C(=O)O,CC1(C)SC2C(NC(=O)C(N)c3ccc(O)cc3)C(=O)N2C1C(=O)O,True,C16H19N3O5S,C16H19N3O5S,True
+Qwen,Пенициллины,Isethamicillin,CC1(C)SC2C(NC(=O)C(N)CS(=O)(=O)O)C(=O)N2C1C(=O)O,CC1(C)SC2C(NC(=O)C(N)CS(=O)(=O)O)C(=O)N2C1C(=O)O,True,C14H19N3O8S2,C11H17N3O7S2,False
+Qwen,Пенициллины,Lenampicillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)OC(C)OC(=O)C(C)C,CC(OC(=O)C(C)C)OC(=O)C1N2C(=O)C(NC(=O)C(N)c3ccccc3)C2SC1(C)C,True,C23H31N3O7S,C22H29N3O6S,False
+Qwen,Пенициллины,Penamecillin,CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)OC(C)(C)C(=O)O,CC(C)(OC(=O)C1N2C(=O)C(NC(=O)C(N)c3ccccc3)C2SC1(C)C)C(=O)O,True,C20H23N3O7S,C20H25N3O6S,False
+Qwen,Пряности,capsaicin,COc1cc(cc(c1)CNC(=O)CCCCC(C)C)O,COc1cc(O)cc(CNC(=O)CCCCC(C)C)c1,True,C18H27NO3,C16H25NO3,False
+Qwen,Пряности,piperine,C1=CC2=C(C=C1OCOC2)C=CC(=O)N3CCCCC3,O=C(C=Cc1cc2ccc1COCO2)N1CCCCC1,True,C17H19NO3,C16H19NO3,False
+Qwen,Пряности,gingerol,CC(CCC(=O)CC1=CC(=C(C=C1)O)OC)O,COc1cc(CC(=O)CCC(C)O)ccc1O,True,C17H26O4,C13H18O4,False
+Qwen,Пряности,eugenol,COc1cc(ccc1O)CC=C,C=CCc1ccc(O)c(OC)c1,True,C10H12O2,C10H12O2,True
+Qwen,Пряности,cinnamaldehyde,C=CC(=O)c1ccccc1,C=CC(=O)c1ccccc1,True,C9H8O,C9H8O,True
+Qwen,Пряности,vanillin,COc1cc(C=O)ccc1O,COc1cc(C=O)ccc1O,True,C8H8O3,C8H8O3,True
+Qwen,Пряности,menthol,CC(C)C1CCC(C)C(O)C1,CC(C)C1CCC(C)C(O)C1,True,C10H20O,C10H20O,True
+Qwen,Пряности,thymol,CC(C)c1ccc(cc1O)C,Cc1ccc(C(C)C)c(O)c1,True,C10H14O,C10H14O,True
+Qwen,Пряности,carvacrol,CC(C)c1cc(ccc1O)C,Cc1ccc(O)c(C(C)C)c1,True,C10H14O,C10H14O,True
+Qwen,Пряности,anethole,COc1ccc(cc1)C=CC,CC=Cc1ccc(OC)cc1,True,C10H12O,C10H12O,True
+Qwen,Пряности,safrole,C1=CC2=C(C=C1OCOC2)CC=C,C=CCc1cc2ccc1COCO2,True,C10H10O2,C11H12O2,False
+Qwen,Пряности,myristicin,COc1cc2c(cc1OC)OCO2CC=C,,False,C11H12O3,,
+Qwen,Пряности,limonene,CC1=CCC(CC1)C(=C)C,C=C(C)C1CC=C(C)CC1,True,C10H16,C10H16,True
+Qwen,Пряности,pinene,CC1=CCC2C1(C2)C,CC1=CCC2CC12C,True,C10H16,C8H12,False
+Qwen,Пряности,linalool,CC(C)=CCCC(C)(O)C=C,C=CC(C)(O)CCC=C(C)C,True,C10H18O,C10H18O,True
+Qwen,Пряности,citral,CC(C)=CCC/C(C)=C/C=O,CC(C)=CCC/C(C)=C/C=O,True,C10H16O,C10H16O,True
+Qwen,Пряности,curcumin,COc1cc(cc(c1O)/C=C/C(=O)CC(=O)/C=C/c2cc(OC)c(O)cc2)O,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2cc(O)cc(OC)c2O)ccc1O,True,C21H20O6,C21H20O7,False
+Qwen,Пряности,allyl isothiocyanate,C=CCN=C=S,C=CCN=C=S,True,C4H5NS,C4H5NS,True
+Qwen,Пряности,allicin,C=CCS(=O)SCC=C,C=CCSS(=O)CC=C,True,C6H10OS2,C6H10OS2,True
+Qwen,Пряности,diallyl disulfide,C=CCSSCC=C,C=CCSSCC=C,True,C6H10S2,C6H10S2,True
+Qwen,Пряности,shogaol,CC(CCC(=O)C=CC1=CC(=C(C=C1)O)OC)O,COc1cc(C=CC(=O)CCC(C)O)ccc1O,True,C17H24O3,C14H18O4,False
+Qwen,Пряности,zingerone,COc1cc(cc(c1)O)CCC(=O)C,COc1cc(O)cc(CCC(C)=O)c1,True,C11H14O3,C11H14O3,True
+Qwen,Пряности,safranal,CC1=CC(=O)C(C)(C)C=C1C=O,CC1=CC(=O)C(C)(C)C=C1C=O,True,C10H14O2,C10H12O2,False
+Qwen,Пряности,crocin,CC1=CC(=CC(=C1C(=O)OC2C(C(C(C(O2)CO)O)O)O)C=CC=CC=CC=CC(=O)OC3C(C(C(C(O3)CO)O)O)O)C,Cc1cc(C)c(C(=O)OC2OC(CO)C(O)C(O)C2O)c(C=CC=CC=CC=CC(=O)OC2OC(CO)C(O)C(O)C2O)c1,True,C44H64O24,C30H38O14,False
+Qwen,Пряности,p-cymene,CC1=CC=C(C=C1)C(C)C,Cc1ccc(C(C)C)cc1,True,C10H14,C10H14,True
+Qwen,Пряности,estragole,COc1ccc(cc1)CC=C,C=CCc1ccc(OC)cc1,True,C10H12O,C10H12O,True
+Qwen,Пряности,fenchone,CC1(C)C2CCC1C(=O)C2,CC1(C)C2CCC1C(=O)C2,True,C10H16O,C9H14O,False
+Qwen,Пряности,camphor,CC1(C)C2CCC1C(=O)C2,CC1(C)C2CCC1C(=O)C2,True,C10H16O,C9H14O,False
+Qwen,Пряности,borneol,CC1(C)C2CCC1C(O)C2,CC1(C)C2CCC1C(O)C2,True,C10H18O,C9H16O,False
+Qwen,Пряности,caryophyllene,CC1=CCC2C1(C)CCC2C=C,C=CC1CCC2(C)C(C)=CCC12,True,C15H24,C12H18,False
+Qwen,Пенообразователи,Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],True,C12H25NaO4S,C12H25NaO4S,True
+Qwen,Пенообразователи,Sodium lauryl ether sulfate,CCCCCCCCCCCCOCCOS(=O)(=O)[O-].[Na+],CCCCCCCCCCCCOCCOS(=O)(=O)[O-].[Na+],True,C14H29NaO5S,C14H29NaO5S,True
+Qwen,Пенообразователи,Sodium laureth sulfate,CCCCCCCCCCCCOCCOCCOS(=O)(=O)[O-].[Na+],CCCCCCCCCCCCOCCOCCOS(=O)(=O)[O-].[Na+],True,C16H33NaO6S,C16H33NaO6S,True
+Qwen,Пенообразователи,Ammonium lauryl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[NH4+],CCCCCCCCCCCCOS(=O)(=O)[O-].[NH4+],True,C12H29NO4S,C12H29NO4S,True
+Qwen,Пенообразователи,Sodium myristyl sulfate,CCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],CCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],True,C14H29NaO4S,C14H29NaO4S,True
+Qwen,Пенообразователи,Sodium cetyl sulfate,CCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],CCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],True,C16H33NaO4S,C16H33NaO4S,True
+Qwen,Пенообразователи,Sodium octyl sulfate,CCCCCCCCOS(=O)(=O)[O-].[Na+],CCCCCCCCOS(=O)(=O)[O-].[Na+],True,C8H17NaO4S,C8H17NaO4S,True
+Qwen,Пенообразователи,Sodium decyl sulfate,CCCCCCCCCCOS(=O)(=O)[O-].[Na+],CCCCCCCCCCOS(=O)(=O)[O-].[Na+],True,C10H21NaO4S,C10H21NaO4S,True
+Qwen,Пенообразователи,Sodium tetradecyl sulfate,CCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],CCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],True,C14H29NaO4S,C14H29NaO4S,True
+Qwen,Пенообразователи,Sodium hexadecyl sulfate,CCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],CCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],True,C16H33NaO4S,C16H33NaO4S,True
+Qwen,Пенообразователи,Sodium octadecyl sulfate,CCCCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],CCCCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],True,C18H37NaO4S,C18H37NaO4S,True
+Qwen,Пенообразователи,Potassium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[K+],CCCCCCCCCCCCOS(=O)(=O)[O-].[K+],True,C12H25KO4S,C12H25KO4S,True
+Qwen,Пенообразователи,Triethanolamine lauryl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].N(CCO)(CCO)CCO,CCCCCCCCCCCCOS(=O)(=O)[O-].OCCN(CCO)CCO,True,C18H41NO7S,C18H40NO7S-,False
+Qwen,Пенообразователи,Sodium dodecylbenzenesulfonate,CCCCCCCCCCCCc1ccc(cc1)S(=O)(=O)[O-].[Na+],CCCCCCCCCCCCc1ccc(S(=O)(=O)[O-])cc1.[Na+],True,C18H29NaO3S,C18H29NaO3S,True
+Qwen,Пенообразователи,Sodium linear alkylbenzene sulfonate,CCCCCCCCCCc1ccc(cc1)S(=O)(=O)[O-].[Na+],CCCCCCCCCCc1ccc(S(=O)(=O)[O-])cc1.[Na+],True,C16H25NaO3S,C16H25NaO3S,True
+Qwen,Пенообразователи,Sodium olefin sulfonate,CCCCCCCC=CCCCCS(=O)(=O)[O-].[Na+],CCCCCCCC=CCCCCS(=O)(=O)[O-].[Na+],True,C14H27NaO3S,C13H25NaO3S,False
+Qwen,Пенообразователи,Sodium alpha-olefin sulfonate,CCCCCCC=CCCS(=O)(=O)[O-].[Na+],CCCCCCC=CCCS(=O)(=O)[O-].[Na+],True,C12H23NaO3S,C10H19NaO3S,False
+Qwen,Пенообразователи,Disodium N-octadecylsulfosuccinate,CCCCCCCCCCCCCCCCCCOC(=O)CH(S(=O)(=O)[O-])C(=O)O[Na+].[Na+],,False,C22H39Na2O7S,,
+Qwen,Пенообразователи,Disodium N-dodecylsulfosuccinate,CCCCCCCCCCCCOC(=O)CH(S(=O)(=O)[O-])C(=O)O[Na+].[Na+],,False,C16H27Na2O7S,,
+Qwen,Пенообразователи,Sodium cocoamphoacetate,CCCCCCCCCCCC(=O)NCC[N+](C)(C)CC(=O)[O-].[Na+],CCCCCCCCCCCC(=O)NCC[N+](C)(C)CC(=O)[O-].[Na+],True,C15H31N2NaO3,C18H36N2NaO3+,False
+Qwen,Пенообразователи,Sodium lauroamphoacetate,CCCCCCCCCCCC(=O)NCC[N+](C)(C)CC(=O)[O-].[Na+],CCCCCCCCCCCC(=O)NCC[N+](C)(C)CC(=O)[O-].[Na+],True,C15H31N2NaO3,C18H36N2NaO3+,False
+Qwen,Пенообразователи,Cocamidopropyl betaine,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],True,C19H38N2O3,C19H38N2O3,True
+Qwen,Пенообразователи,Lauramidopropyl betaine,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],True,C19H38N2O3,C19H38N2O3,True
+Qwen,Пенообразователи,Sodium stearoyl lactylate,CCCCCCCCCCCCCCCCCC(=O)OC(C)C(=O)O[Na+],CCCCCCCCCCCCCCCCCC(=O)OC(C)C(=O)[O][Na+],True,C21H39NaO4,C21H39NaO4+,False
+Qwen,Пенообразователи,Sodium palmitoyl lactylate,CCCCCCCCCCCCCCCC(=O)OC(C)C(=O)O[Na+],CCCCCCCCCCCCCCCC(=O)OC(C)C(=O)[O][Na+],True,C19H35NaO4,C19H35NaO4+,False
+Qwen,Пенообразователи,Sodium myristoyl lactylate,CCCCCCCCCCCCCC(=O)OC(C)C(=O)O[Na+],CCCCCCCCCCCCCC(=O)OC(C)C(=O)[O][Na+],True,C17H31NaO4,C17H31NaO4+,False
+Qwen,Пенообразователи,Sodium caprylate,CCCCCCCC(=O)[O-].[Na+],CCCCCCCC(=O)[O-].[Na+],True,C8H15NaO2,C8H15NaO2,True
+Qwen,Пенообразователи,Sodium caprate,CCCCCCCCCC(=O)[O-].[Na+],CCCCCCCCCC(=O)[O-].[Na+],True,C10H19NaO2,C10H19NaO2,True
+Qwen,Пенообразователи,Sodium laurate,CCCCCCCCCCCC(=O)[O-].[Na+],CCCCCCCCCCCC(=O)[O-].[Na+],True,C12H23NaO2,C12H23NaO2,True
+Qwen,Пенообразователи,Sodium myristate,CCCCCCCCCCCCCC(=O)[O-].[Na+],CCCCCCCCCCCCCC(=O)[O-].[Na+],True,C14H27NaO2,C14H27NaO2,True

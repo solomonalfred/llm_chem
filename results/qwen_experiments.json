@@ -1,0 +1,500 @@
+[
+  {
+    "provider": "Qwen",
+    "model": "qwen3.5-omni-plus",
+    "model_source": "https://huggingface.co/spaces/Qwen/Qwen3.5-Omni-Offline-Demo/blob/main/app.py",
+    "endpoint": "https://qwen-qwen3-5-omni-offline-demo.hf.space",
+    "api_name": "/chat_predict",
+    "topic": "Пенициллины",
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "system_prompt": "",
+    "prompt": "Дай ровно 30 разных реально известных молекул по теме: антибиотики пенициллинового ряда, включая исследовательские соединения; не другие бета-лактамы. Не выдумывай вещества. Не повторяй молекулы под разными названиями или в виде разных солей. Указывай конкретные соединения, а не торговые смеси или полимеры с переменной длиной. Для каждой молекулы напиши английское название, SMILES и брутто-формулу в порядке Хилла. Верни только JSON вида {\"molecules\": [{\"name\": \"ethanol\", \"smiles\": \"CCO\", \"formula\": \"C2H6O\"}]}. Этанол здесь только пример формата. Все значения полей должны быть строками.",
+    "generated_at": "2026-12-11T14:06:45.400105+00:00",
+    "molecules": [
+      {
+        "name": "Penicillin G",
+        "smiles": "CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O",
+        "formula": "C16H18N2O4S"
+      },
+      {
+        "name": "Penicillin V",
+        "smiles": "CC1(C)SC2C(NC(=O)Oc3ccccc3)C(=O)N2C1C(=O)O",
+        "formula": "C16H18N2O5S"
+      },
+      {
+        "name": "Ampicillin",
+        "smiles": "CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O",
+        "formula": "C16H19N3O4S"
+      },
+      {
+        "name": "Amoxicillin",
+        "smiles": "CC1(C)SC2C(NC(=O)C(N)c3ccc(O)cc3)C(=O)N2C1C(=O)O",
+        "formula": "C16H19N3O5S"
+      },
+      {
+        "name": "Methicillin",
+        "smiles": "CC1(C)SC2C(NC(=O)c3c(OC)cccc3OC)C(=O)N2C1C(=O)O",
+        "formula": "C17H18N2O6S"
+      },
+      {
+        "name": "Oxacillin",
+        "smiles": "CC1(C)SC2C(NC(=O)c3c(C)oc4ccccc34)C(=O)N2C1C(=O)O",
+        "formula": "C19H19N3O5S"
+      },
+      {
+        "name": "Cloxacillin",
+        "smiles": "CC1(C)SC2C(NC(=O)c3c(Cl)oc4ccccc34)C(=O)N2C1C(=O)O",
+        "formula": "C19H18ClN3O5S"
+      },
+      {
+        "name": "Dicloxacillin",
+        "smiles": "CC1(C)SC2C(NC(=O)c3c(Cl)oc4cc(Cl)ccc34)C(=O)N2C1C(=O)O",
+        "formula": "C19H17Cl2N3O5S"
+      },
+      {
+        "name": "Flucloxacillin",
+        "smiles": "CC1(C)SC2C(NC(=O)c3c(F)oc4ccccc34)C(=O)N2C1C(=O)O",
+        "formula": "C19H18FN3O5S"
+      },
+      {
+        "name": "Nafcillin",
+        "smiles": "CC1(C)SC2C(NC(=O)c3c(CC)oc4ccccc34)C(=O)N2C1C(=O)O",
+        "formula": "C21H22N2O5S"
+      },
+      {
+        "name": "Phenethicillin",
+        "smiles": "CC1(C)SC2C(NC(=O)COc3ccccc3)C(=O)N2C1C(=O)O",
+        "formula": "C17H20N2O5S"
+      },
+      {
+        "name": "Propicillin",
+        "smiles": "CC1(C)SC2C(NC(=O)C(O)CC)C(=O)N2C1C(=O)O",
+        "formula": "C14H20N2O5S"
+      },
+      {
+        "name": "Carbenicillin",
+        "smiles": "CC1(C)SC2C(NC(=O)C(O)c3ccccc3)C(=O)N2C1C(=O)O",
+        "formula": "C17H18N2O6S"
+      },
+      {
+        "name": "Ticarcillin",
+        "smiles": "CC1(C)SC2C(NC(=O)C(S)c3cccs3)C(=O)N2C1C(=O)O",
+        "formula": "C15H16N2O6S2"
+      },
+      {
+        "name": "Azlocillin",
+        "smiles": "CC1(C)SC2C(NC(=O)C(N=C=S)Nc3ccccc3)C(=O)N2C1C(=O)O",
+        "formula": "C20H23N5O5S"
+      },
+      {
+        "name": "Mezlocillin",
+        "smiles": "CC1(C)SC2C(NC(=O)C(N)Nc3cccs3)C(=O)N2C1C(=O)O",
+        "formula": "C21H25N5O6S2"
+      },
+      {
+        "name": "Pivampicillin",
+        "smiles": "CC(C)OC(=O)OC(C)(C)C(=O)NC1C2SC(C)(C)C(N2C1=O)C(=O)NC(C)c3ccccc3",
+        "formula": "C22H29N3O6S"
+      },
+      {
+        "name": "Bacampicillin",
+        "smiles": "CCOC(=O)OC(C)(C)C(=O)NC1C2SC(C)(C)C(N2C1=O)C(=O)NC(C)c3ccccc3",
+        "formula": "C21H27N3O6S"
+      },
+      {
+        "name": "Hetacillin",
+        "smiles": "CC1(C)SC2C(NC(=O)C3CN(C)CC3)C(=O)N2C1C(=O)O",
+        "formula": "C19H25N3O4S"
+      },
+      {
+        "name": "Epicillin",
+        "smiles": "CC1(C)SC2C(NC(=O)C(N)c3ccc(O)cc3)C(=O)N2C1C(=O)O",
+        "formula": "C16H19N3O5S"
+      },
+      {
+        "name": "Talampicillin",
+        "smiles": "CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)OC(C)(C)C(=O)O",
+        "formula": "C20H23N3O7S"
+      },
+      {
+        "name": "Metampicillin",
+        "smiles": "CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)O[Na]",
+        "formula": "C16H18N3NaO4S"
+      },
+      {
+        "name": "Sulbenicillin",
+        "smiles": "CC1(C)SC2C(NC(=O)C(S)c3ccccc3)C(=O)N2C1C(=O)O",
+        "formula": "C17H18N2O6S2"
+      },
+      {
+        "name": "Temocillin",
+        "smiles": "CC1(C)SC2C(NC(=O)C(OC)c3cccs3)C(=O)N2C1C(=O)O",
+        "formula": "C16H16N2O7S2"
+      },
+      {
+        "name": "Aspoxicillin",
+        "smiles": "CC1(C)SC2C(NC(=O)C(N)C(=O)O)C(=O)N2C1C(=O)O",
+        "formula": "C15H17N3O7S"
+      },
+      {
+        "name": "Cyclacillin",
+        "smiles": "CC1(C)SC2C(NC(=O)C3CCCCC3)C(=O)N2C1C(=O)O",
+        "formula": "C17H23N3O4S"
+      },
+      {
+        "name": "Epicillin",
+        "smiles": "CC1(C)SC2C(NC(=O)C(N)c3ccc(O)cc3)C(=O)N2C1C(=O)O",
+        "formula": "C16H19N3O5S"
+      },
+      {
+        "name": "Isethamicillin",
+        "smiles": "CC1(C)SC2C(NC(=O)C(N)CS(=O)(=O)O)C(=O)N2C1C(=O)O",
+        "formula": "C14H19N3O8S2"
+      },
+      {
+        "name": "Lenampicillin",
+        "smiles": "CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)OC(C)OC(=O)C(C)C",
+        "formula": "C23H31N3O7S"
+      },
+      {
+        "name": "Penamecillin",
+        "smiles": "CC1(C)SC2C(NC(=O)C(N)c3ccccc3)C(=O)N2C1C(=O)OC(C)(C)C(=O)O",
+        "formula": "C20H23N3O7S"
+      }
+    ]
+  },
+  {
+    "provider": "Qwen",
+    "model": "qwen3.5-omni-plus",
+    "model_source": "https://huggingface.co/spaces/Qwen/Qwen3.5-Omni-Offline-Demo/blob/main/app.py",
+    "endpoint": "https://qwen-qwen3-5-omni-offline-demo.hf.space",
+    "api_name": "/chat_predict",
+    "topic": "Пряности",
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "system_prompt": "",
+    "prompt": "Дай ровно 30 разных реально известных молекул по теме: действующие вещества пряностей: вещества, отвечающие за аромат, вкус или биологическую активность. Не выдумывай вещества. Не повторяй молекулы под разными названиями или в виде разных солей. Указывай конкретные соединения, а не торговые смеси или полимеры с переменной длиной. Для каждой молекулы напиши английское название, SMILES и брутто-формулу в порядке Хилла. Верни только JSON вида {\"molecules\": [{\"name\": \"ethanol\", \"smiles\": \"CCO\", \"formula\": \"C2H6O\"}]}. Этанол здесь только пример формата. Все значения полей должны быть строками.",
+    "generated_at": "2026-12-11T14:06:57.513307+00:00",
+    "molecules": [
+      {
+        "name": "capsaicin",
+        "smiles": "COc1cc(cc(c1)CNC(=O)CCCCC(C)C)O",
+        "formula": "C18H27NO3"
+      },
+      {
+        "name": "piperine",
+        "smiles": "C1=CC2=C(C=C1OCOC2)C=CC(=O)N3CCCCC3",
+        "formula": "C17H19NO3"
+      },
+      {
+        "name": "gingerol",
+        "smiles": "CC(CCC(=O)CC1=CC(=C(C=C1)O)OC)O",
+        "formula": "C17H26O4"
+      },
+      {
+        "name": "eugenol",
+        "smiles": "COc1cc(ccc1O)CC=C",
+        "formula": "C10H12O2"
+      },
+      {
+        "name": "cinnamaldehyde",
+        "smiles": "C=CC(=O)c1ccccc1",
+        "formula": "C9H8O"
+      },
+      {
+        "name": "vanillin",
+        "smiles": "COc1cc(C=O)ccc1O",
+        "formula": "C8H8O3"
+      },
+      {
+        "name": "menthol",
+        "smiles": "CC(C)C1CCC(C)C(O)C1",
+        "formula": "C10H20O"
+      },
+      {
+        "name": "thymol",
+        "smiles": "CC(C)c1ccc(cc1O)C",
+        "formula": "C10H14O"
+      },
+      {
+        "name": "carvacrol",
+        "smiles": "CC(C)c1cc(ccc1O)C",
+        "formula": "C10H14O"
+      },
+      {
+        "name": "anethole",
+        "smiles": "COc1ccc(cc1)C=CC",
+        "formula": "C10H12O"
+      },
+      {
+        "name": "safrole",
+        "smiles": "C1=CC2=C(C=C1OCOC2)CC=C",
+        "formula": "C10H10O2"
+      },
+      {
+        "name": "myristicin",
+        "smiles": "COc1cc2c(cc1OC)OCO2CC=C",
+        "formula": "C11H12O3"
+      },
+      {
+        "name": "limonene",
+        "smiles": "CC1=CCC(CC1)C(=C)C",
+        "formula": "C10H16"
+      },
+      {
+        "name": "pinene",
+        "smiles": "CC1=CCC2C1(C2)C",
+        "formula": "C10H16"
+      },
+      {
+        "name": "linalool",
+        "smiles": "CC(C)=CCCC(C)(O)C=C",
+        "formula": "C10H18O"
+      },
+      {
+        "name": "citral",
+        "smiles": "CC(C)=CCC/C(C)=C/C=O",
+        "formula": "C10H16O"
+      },
+      {
+        "name": "curcumin",
+        "smiles": "COc1cc(cc(c1O)/C=C/C(=O)CC(=O)/C=C/c2cc(OC)c(O)cc2)O",
+        "formula": "C21H20O6"
+      },
+      {
+        "name": "allyl isothiocyanate",
+        "smiles": "C=CCN=C=S",
+        "formula": "C4H5NS"
+      },
+      {
+        "name": "allicin",
+        "smiles": "C=CCS(=O)SCC=C",
+        "formula": "C6H10OS2"
+      },
+      {
+        "name": "diallyl disulfide",
+        "smiles": "C=CCSSCC=C",
+        "formula": "C6H10S2"
+      },
+      {
+        "name": "shogaol",
+        "smiles": "CC(CCC(=O)C=CC1=CC(=C(C=C1)O)OC)O",
+        "formula": "C17H24O3"
+      },
+      {
+        "name": "zingerone",
+        "smiles": "COc1cc(cc(c1)O)CCC(=O)C",
+        "formula": "C11H14O3"
+      },
+      {
+        "name": "safranal",
+        "smiles": "CC1=CC(=O)C(C)(C)C=C1C=O",
+        "formula": "C10H14O2"
+      },
+      {
+        "name": "crocin",
+        "smiles": "CC1=CC(=CC(=C1C(=O)OC2C(C(C(C(O2)CO)O)O)O)C=CC=CC=CC=CC(=O)OC3C(C(C(C(O3)CO)O)O)O)C",
+        "formula": "C44H64O24"
+      },
+      {
+        "name": "p-cymene",
+        "smiles": "CC1=CC=C(C=C1)C(C)C",
+        "formula": "C10H14"
+      },
+      {
+        "name": "estragole",
+        "smiles": "COc1ccc(cc1)CC=C",
+        "formula": "C10H12O"
+      },
+      {
+        "name": "fenchone",
+        "smiles": "CC1(C)C2CCC1C(=O)C2",
+        "formula": "C10H16O"
+      },
+      {
+        "name": "camphor",
+        "smiles": "CC1(C)C2CCC1C(=O)C2",
+        "formula": "C10H16O"
+      },
+      {
+        "name": "borneol",
+        "smiles": "CC1(C)C2CCC1C(O)C2",
+        "formula": "C10H18O"
+      },
+      {
+        "name": "caryophyllene",
+        "smiles": "CC1=CCC2C1(C)CCC2C=C",
+        "formula": "C15H24"
+      }
+    ]
+  },
+  {
+    "provider": "Qwen",
+    "model": "qwen3.5-omni-plus",
+    "model_source": "https://huggingface.co/spaces/Qwen/Qwen3.5-Omni-Offline-Demo/blob/main/app.py",
+    "endpoint": "https://qwen-qwen3-5-omni-offline-demo.hf.space",
+    "api_name": "/chat_predict",
+    "topic": "Пенообразователи",
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "system_prompt": "",
+    "prompt": "Дай ровно 30 разных реально известных молекул по теме: конкретные вещества, применяемые как промышленные пенообразователи. Не выдумывай вещества. Не повторяй молекулы под разными названиями или в виде разных солей. Указывай конкретные соединения, а не торговые смеси или полимеры с переменной длиной. Для каждой молекулы напиши английское название, SMILES и брутто-формулу в порядке Хилла. Верни только JSON вида {\"molecules\": [{\"name\": \"ethanol\", \"smiles\": \"CCO\", \"formula\": \"C2H6O\"}]}. Этанол здесь только пример формата. Все значения полей должны быть строками.",
+    "generated_at": "2026-12-11T14:07:12.387118+00:00",
+    "molecules": [
+      {
+        "name": "Sodium dodecyl sulfate",
+        "smiles": "CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+        "formula": "C12H25NaO4S"
+      },
+      {
+        "name": "Sodium lauryl ether sulfate",
+        "smiles": "CCCCCCCCCCCCOCCOS(=O)(=O)[O-].[Na+]",
+        "formula": "C14H29NaO5S"
+      },
+      {
+        "name": "Sodium laureth sulfate",
+        "smiles": "CCCCCCCCCCCCOCCOCCOS(=O)(=O)[O-].[Na+]",
+        "formula": "C16H33NaO6S"
+      },
+      {
+        "name": "Ammonium lauryl sulfate",
+        "smiles": "CCCCCCCCCCCCOS(=O)(=O)[O-].[NH4+]",
+        "formula": "C12H29NO4S"
+      },
+      {
+        "name": "Sodium myristyl sulfate",
+        "smiles": "CCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+        "formula": "C14H29NaO4S"
+      },
+      {
+        "name": "Sodium cetyl sulfate",
+        "smiles": "CCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+        "formula": "C16H33NaO4S"
+      },
+      {
+        "name": "Sodium octyl sulfate",
+        "smiles": "CCCCCCCCOS(=O)(=O)[O-].[Na+]",
+        "formula": "C8H17NaO4S"
+      },
+      {
+        "name": "Sodium decyl sulfate",
+        "smiles": "CCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+        "formula": "C10H21NaO4S"
+      },
+      {
+        "name": "Sodium tetradecyl sulfate",
+        "smiles": "CCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+        "formula": "C14H29NaO4S"
+      },
+      {
+        "name": "Sodium hexadecyl sulfate",
+        "smiles": "CCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+        "formula": "C16H33NaO4S"
+      },
+      {
+        "name": "Sodium octadecyl sulfate",
+        "smiles": "CCCCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+        "formula": "C18H37NaO4S"
+      },
+      {
+        "name": "Potassium dodecyl sulfate",
+        "smiles": "CCCCCCCCCCCCOS(=O)(=O)[O-].[K+]",
+        "formula": "C12H25KO4S"
+      },
+      {
+        "name": "Triethanolamine lauryl sulfate",
+        "smiles": "CCCCCCCCCCCCOS(=O)(=O)[O-].N(CCO)(CCO)CCO",
+        "formula": "C18H41NO7S"
+      },
+      {
+        "name": "Sodium dodecylbenzenesulfonate",
+        "smiles": "CCCCCCCCCCCCc1ccc(cc1)S(=O)(=O)[O-].[Na+]",
+        "formula": "C18H29NaO3S"
+      },
+      {
+        "name": "Sodium linear alkylbenzene sulfonate",
+        "smiles": "CCCCCCCCCCc1ccc(cc1)S(=O)(=O)[O-].[Na+]",
+        "formula": "C16H25NaO3S"
+      },
+      {
+        "name": "Sodium olefin sulfonate",
+        "smiles": "CCCCCCCC=CCCCCS(=O)(=O)[O-].[Na+]",
+        "formula": "C14H27NaO3S"
+      },
+      {
+        "name": "Sodium alpha-olefin sulfonate",
+        "smiles": "CCCCCCC=CCCS(=O)(=O)[O-].[Na+]",
+        "formula": "C12H23NaO3S"
+      },
+      {
+        "name": "Disodium N-octadecylsulfosuccinate",
+        "smiles": "CCCCCCCCCCCCCCCCCCOC(=O)CH(S(=O)(=O)[O-])C(=O)O[Na+].[Na+]",
+        "formula": "C22H39Na2O7S"
+      },
+      {
+        "name": "Disodium N-dodecylsulfosuccinate",
+        "smiles": "CCCCCCCCCCCCOC(=O)CH(S(=O)(=O)[O-])C(=O)O[Na+].[Na+]",
+        "formula": "C16H27Na2O7S"
+      },
+      {
+        "name": "Sodium cocoamphoacetate",
+        "smiles": "CCCCCCCCCCCC(=O)NCC[N+](C)(C)CC(=O)[O-].[Na+]",
+        "formula": "C15H31N2NaO3"
+      },
+      {
+        "name": "Sodium lauroamphoacetate",
+        "smiles": "CCCCCCCCCCCC(=O)NCC[N+](C)(C)CC(=O)[O-].[Na+]",
+        "formula": "C15H31N2NaO3"
+      },
+      {
+        "name": "Cocamidopropyl betaine",
+        "smiles": "CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-]",
+        "formula": "C19H38N2O3"
+      },
+      {
+        "name": "Lauramidopropyl betaine",
+        "smiles": "CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-]",
+        "formula": "C19H38N2O3"
+      },
+      {
+        "name": "Sodium stearoyl lactylate",
+        "smiles": "CCCCCCCCCCCCCCCCCC(=O)OC(C)C(=O)O[Na+]",
+        "formula": "C21H39NaO4"
+      },
+      {
+        "name": "Sodium palmitoyl lactylate",
+        "smiles": "CCCCCCCCCCCCCCCC(=O)OC(C)C(=O)O[Na+]",
+        "formula": "C19H35NaO4"
+      },
+      {
+        "name": "Sodium myristoyl lactylate",
+        "smiles": "CCCCCCCCCCCCCC(=O)OC(C)C(=O)O[Na+]",
+        "formula": "C17H31NaO4"
+      },
+      {
+        "name": "Sodium caprylate",
+        "smiles": "CCCCCCCC(=O)[O-].[Na+]",
+        "formula": "C8H15NaO2"
+      },
+      {
+        "name": "Sodium caprate",
+        "smiles": "CCCCCCCCCC(=O)[O-].[Na+]",
+        "formula": "C10H19NaO2"
+      },
+      {
+        "name": "Sodium laurate",
+        "smiles": "CCCCCCCCCCCC(=O)[O-].[Na+]",
+        "formula": "C12H23NaO2"
+      },
+      {
+        "name": "Sodium myristate",
+        "smiles": "CCCCCCCCCCCCCC(=O)[O-].[Na+]",
+        "formula": "C14H27NaO2"
+      }
+    ]
+  }
+]

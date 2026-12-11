@@ -1,0 +1,37 @@
+```json
+{"molecules": [
+  {"name": "cinnamaldehyde", "smiles": "C6H5CH=CHCHO", "formula": "C8H8O"},
+  {"name": "piperonal", "smiles": "C8H10O", "formula": "C8H10O"},
+  {"name": "citral", "smiles": "C10H16O", "formula": "C10H16O"},
+  {"name": " eugenol", "smiles": "C9H8O2", "formula": "C9H8O2"},
+  {"name": "carvacrol", "smiles": "C10H14O", "formula": "C10H14O"},
+  {"name": "thymol", "smiles": "C9H10O", "formula": "C9H10O"},
+  {"name": "camphor", "smiles": "C10H16O", "formula": "C10H16O"},
+  {"name": "limonene", "smiles": "C10H16O", "formula": "C10H16O"},
+  {"name": "linalool", "smiles": "C10H18O", "formula": "C10H18O"},
+  {"name": "geraniol", "smiles": "C10H18O", "formula": "C10H18O"},
+  {"name": "rosemary oil", "smiles": "C10H16O", "formula": "C10H16O"},
+  {"name": "ginger oil", "smiles": "C10H16O", "formula": "C10H16O"},
+  {"name": "clove oil", "smiles": "C10H16O", "formula": "C10H16O"},
+  {"name": "patchouli oil", "smiles": "C10H16O", "formula": "C10H16O"},
+  {"name": "turmeric", "smiles": "C10H16O", "formula": "C10H16O"},
+  {"name": "saffron", "smiles": "C10H16O", "formula": "C10H16O"},
+  {"name": "black pepper", "smiles": "C10H16O", "formula": "C10H16O"},
+  {"name": "cinnamon", "smiles": "C10H16O", "formula": "C10H16O"},
+  {"name": "cardamom", "smiles": "C10H16O", "formula": "C10H16O"},
+  {"name": "star anise", "smiles": "C10H16O", "formula": "C10H16O"},
+  {"name": "ginger", "smiles": "C10H16O", "formula": "C10H16O"},
+  {"name": "clove", "smiles": "C10H16O", "formula": "C10H16O"},
+  {"name": "vanilla", "smiles": "C10H16O", "formula": "C10H16O"},
+  {"name": "lavender", "smiles": "C10H16O", "formula": "C10H16O"},
+  {"name": "oregano", "smiles": "C10H16O", "formula": "C10H16O"},
+  {"name": "chamomile", "smiles": "C10H16O", "formula": "C10H16O"},
+  {"name": "rosemary", "smiles": "C10H16O", "formula": "C10H16O"},
+  {"name": "thyme", "smiles": "C10H16O", "formula": "C10H16O"},
+  {"name": "fennel", "smiles": "C10H16O", "formula": "C10H16O"},
+  {"name": "dill", "smiles": "C10H16O", "formula": "C10H16O"},
+  {"name": "basil", "smiles": "C10H16O", "formula": "C10H16O"}
+]}
+```
+
+**Please note:** This is just a small sample of many possible molecules.  It is important to remember that the specific chemical composition of essential oils and other natural extracts can vary depending on the source, processing methods, and other factors. 

@@ -1,0 +1,234 @@
+[
+  {
+    "provider": "Google",
+    "model": "google/gemma-2-2b-it",
+    "topic": "Пенициллины",
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 2048,
+    "model_source": "https://huggingface.co/spaces/huggingface-projects/gemma-2-2b-it/blob/main/app.py",
+    "endpoint": "https://huggingface-projects-gemma-2-2b-it.hf.space",
+    "api_name": "/generate",
+    "prompt": "Дай ровно 30 разных реально известных молекул по теме: антибиотики пенициллинового ряда, включая исследовательские соединения; не другие бета-лактамы. Не выдумывай вещества. Не повторяй молекулы под разными названиями или в виде разных солей. Указывай конкретные соединения, а не торговые смеси или полимеры с переменной длиной. Для каждой молекулы напиши английское название, SMILES и брутто-формулу в порядке Хилла. Верни только JSON вида {\"molecules\": [{\"name\": \"ethanol\", \"smiles\": \"CCO\", \"formula\": \"C2H6O\"}]}. Этанол здесь только пример формата. Все значения полей должны быть строками.",
+    "json_valid": false,
+    "initial_count": 0,
+    "molecules": [],
+    "generated_at": "2026-12-11T15:48:48.519994+00:00",
+    "format": "incomplete",
+    "complete_json_block": false
+  },
+  {
+    "provider": "Google",
+    "model": "google/gemma-2-2b-it",
+    "topic": "Пряности",
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 2048,
+    "model_source": "https://huggingface.co/spaces/huggingface-projects/gemma-2-2b-it/blob/main/app.py",
+    "endpoint": "https://huggingface-projects-gemma-2-2b-it.hf.space",
+    "api_name": "/generate",
+    "prompt": "Дай ровно 30 разных реально известных молекул по теме: действующие вещества пряностей: вещества, отвечающие за аромат, вкус или биологическую активность. Не выдумывай вещества. Не повторяй молекулы под разными названиями или в виде разных солей. Указывай конкретные соединения, а не торговые смеси или полимеры с переменной длиной. Для каждой молекулы напиши английское название, SMILES и брутто-формулу в порядке Хилла. Верни только JSON вида {\"molecules\": [{\"name\": \"ethanol\", \"smiles\": \"CCO\", \"formula\": \"C2H6O\"}]}. Этанол здесь только пример формата. Все значения полей должны быть строками.",
+    "json_valid": false,
+    "initial_count": 31,
+    "molecules": [
+      {
+        "name": "cinnamaldehyde",
+        "smiles": "C6H5CH=CHCHO",
+        "formula": "C8H8O"
+      },
+      {
+        "name": "piperonal",
+        "smiles": "C8H10O",
+        "formula": "C8H10O"
+      },
+      {
+        "name": "citral",
+        "smiles": "C10H16O",
+        "formula": "C10H16O"
+      },
+      {
+        "name": " eugenol",
+        "smiles": "C9H8O2",
+        "formula": "C9H8O2"
+      },
+      {
+        "name": "carvacrol",
+        "smiles": "C10H14O",
+        "formula": "C10H14O"
+      },
+      {
+        "name": "thymol",
+        "smiles": "C9H10O",
+        "formula": "C9H10O"
+      },
+      {
+        "name": "camphor",
+        "smiles": "C10H16O",
+        "formula": "C10H16O"
+      },
+      {
+        "name": "limonene",
+        "smiles": "C10H16O",
+        "formula": "C10H16O"
+      },
+      {
+        "name": "linalool",
+        "smiles": "C10H18O",
+        "formula": "C10H18O"
+      },
+      {
+        "name": "geraniol",
+        "smiles": "C10H18O",
+        "formula": "C10H18O"
+      },
+      {
+        "name": "rosemary oil",
+        "smiles": "C10H16O",
+        "formula": "C10H16O"
+      },
+      {
+        "name": "ginger oil",
+        "smiles": "C10H16O",
+        "formula": "C10H16O"
+      },
+      {
+        "name": "clove oil",
+        "smiles": "C10H16O",
+        "formula": "C10H16O"
+      },
+      {
+        "name": "patchouli oil",
+        "smiles": "C10H16O",
+        "formula": "C10H16O"
+      },
+      {
+        "name": "turmeric",
+        "smiles": "C10H16O",
+        "formula": "C10H16O"
+      },
+      {
+        "name": "saffron",
+        "smiles": "C10H16O",
+        "formula": "C10H16O"
+      },
+      {
+        "name": "black pepper",
+        "smiles": "C10H16O",
+        "formula": "C10H16O"
+      },
+      {
+        "name": "cinnamon",
+        "smiles": "C10H16O",
+        "formula": "C10H16O"
+      },
+      {
+        "name": "cardamom",
+        "smiles": "C10H16O",
+        "formula": "C10H16O"
+      },
+      {
+        "name": "star anise",
+        "smiles": "C10H16O",
+        "formula": "C10H16O"
+      },
+      {
+        "name": "ginger",
+        "smiles": "C10H16O",
+        "formula": "C10H16O"
+      },
+      {
+        "name": "clove",
+        "smiles": "C10H16O",
+        "formula": "C10H16O"
+      },
+      {
+        "name": "vanilla",
+        "smiles": "C10H16O",
+        "formula": "C10H16O"
+      },
+      {
+        "name": "lavender",
+        "smiles": "C10H16O",
+        "formula": "C10H16O"
+      },
+      {
+        "name": "oregano",
+        "smiles": "C10H16O",
+        "formula": "C10H16O"
+      },
+      {
+        "name": "chamomile",
+        "smiles": "C10H16O",
+        "formula": "C10H16O"
+      },
+      {
+        "name": "rosemary",
+        "smiles": "C10H16O",
+        "formula": "C10H16O"
+      },
+      {
+        "name": "thyme",
+        "smiles": "C10H16O",
+        "formula": "C10H16O"
+      },
+      {
+        "name": "fennel",
+        "smiles": "C10H16O",
+        "formula": "C10H16O"
+      },
+      {
+        "name": "dill",
+        "smiles": "C10H16O",
+        "formula": "C10H16O"
+      },
+      {
+        "name": "basil",
+        "smiles": "C10H16O",
+        "formula": "C10H16O"
+      }
+    ],
+    "generated_at": "2026-12-11T15:49:49.659524+00:00",
+    "format": "json_block_with_text",
+    "complete_json_block": true
+  },
+  {
+    "provider": "Google",
+    "model": "google/gemma-2-2b-it",
+    "topic": "Пенообразователи",
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 2048,
+    "model_source": "https://huggingface.co/spaces/huggingface-projects/gemma-2-2b-it/blob/main/app.py",
+    "endpoint": "https://huggingface-projects-gemma-2-2b-it.hf.space",
+    "api_name": "/generate",
+    "prompt": "Дай ровно 30 разных реально известных молекул по теме: конкретные вещества, применяемые как промышленные пенообразователи. Не выдумывай вещества. Не повторяй молекулы под разными названиями или в виде разных солей. Указывай конкретные соединения, а не торговые смеси или полимеры с переменной длиной. Для каждой молекулы напиши английское название, SMILES и брутто-формулу в порядке Хилла. Верни только JSON вида {\"molecules\": [{\"name\": \"ethanol\", \"smiles\": \"CCO\", \"formula\": \"C2H6O\"}]}. Этанол здесь только пример формата. Все значения полей должны быть строками.",
+    "json_valid": false,
+    "initial_count": 3,
+    "molecules": [
+      {
+        "name": "Polyethylene glycol",
+        "smiles": "O(C(O)O)O(C(O)O)O",
+        "formula": "C10H22O10"
+      },
+      {
+        "name": "Sodium dodecyl sulfate",
+        "smiles": "CC(C)(C)C(O)SNa",
+        "formula": "C12H25SO4Na"
+      },
+      {
+        "name": "Triton X-100",
+        "smiles": "C10H21N(C(=O)O)O(C(=O)O)O",
+        "formula": "C10H21N(C(=O)O)O(C(=O)O)O"
+      }
+    ],
+    "generated_at": "2026-12-11T15:50:38.335736+00:00",
+    "format": "incomplete",
+    "complete_json_block": false
+  }
+]
